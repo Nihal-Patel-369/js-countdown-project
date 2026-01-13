@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Countdown & Quotes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>Countdown & Quotes</h1>
+
+
+    <section id="countdown" class="card">
+      <h2>Countdown</h2>
+      <div class="controls">
+        <input id="targetInput" type="datetime-local" />
+        <button id="setBtn">Set</button>
+        <button id="pauseBtn">Pause</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+      <div id="timeDisplay" class="time-display">—</div>
+    </section>
+
+    <section id="quotes" class="card">
+      <h2>Quotes</h2>
+
+      <div class="quoteBox">
+        <p id="quoteText">"Loading quotes..."</p>
+        <p id="quoteAuthor">—</p>
+      </div>
+
+      <div class="quoteControls">
+        <button id="newQuoteBtn">New Quote</button>
+        <label><input id="autoCheckbox" type="checkbox" /> Auto-rotate</label>
+      </div>
+
+    </section>
+
+  </div>
+
+
+  <script src="script.js"></script>
+  
+</body>
+</html>
